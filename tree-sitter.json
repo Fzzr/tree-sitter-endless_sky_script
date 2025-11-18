@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "endless_sky_script",
+      "camelcase": "EndlessSkyScript",
+      "title": "Endless Sky Script",
+      "scope": "source.endless_sky_script",
+      "file-types": [
+        "txt"
+      ],
+      "injection-regex": "^endless_sky_script$",
+      "class-name": "TreeSitterEndlessSkyScript"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "GPL3",
+    "description": "Endless Sky data file language",
+    "authors": [
+      {
+        "name": "Benjamin Milman",
+        "email": "bpmilman@gmail.com",
+        "url": "https://github.com/Fzzr"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Fzzr/tree-sitter-endless_sky_script"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
